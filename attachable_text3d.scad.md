@@ -1,4 +1,4 @@
-# LibFile: attachable\_text3d.scad
+# LibFile: attachable_text3d.scad
 
 OpenSCAD module for creating blocks of 3D text that are attachable with BOSL2.
 
@@ -107,12 +107,12 @@ These libraries are available under a CC-BY-4.0 license.
 ## Section: Attachable Text Modules
 
 
-### Module: attachable\_text3d()
+### Module: attachable_text3d()
 
 **Usage:** 
 
-- attachable\_text3d(text);
-- attachable\_text3d(text, &lt;font="Liberation Sans"&gt;, &lt;size=10&gt;, &lt;h=1&gt;, &lt;pad=0&gt;, &lt;anchor=CENTER&gt;, &lt;spin=0&gt;, &lt;orient=UP&gt;);
+- attachable_text3d(text);
+- attachable_text3d(text, &lt;font="Liberation Sans"&gt;, &lt;size=10&gt;, &lt;h=1&gt;, &lt;pad=0&gt;, &lt;anchor=CENTER&gt;, &lt;spin=0&gt;, &lt;orient=UP&gt;);
 
 **Description:** 
 
@@ -227,13 +227,13 @@ Anchor Name | Position Description
 ## Section: Boundary Functions
 
 
-### Function: attachable\_text3d\_boundary()
+### Function: attachable_text3d_boundary()
 
 **Usage:** 
 
-- boundary = attachable\_text3d\_boundary(text);
-- boundary = attachable\_text3d\_boundary(texts);
-- boundary = attachable\_text3d\_boundary(texts, &lt;font="Liberation Sans"&gt;, &lt;size=10&gt;, &lt;h=1&gt;, &lt;line\_spacing=0.5&gt;, &lt;pad=0&gt;);
+- boundary = attachable_text3d_boundary(text);
+- boundary = attachable_text3d_boundary(texts);
+- boundary = attachable_text3d_boundary(texts, &lt;font="Liberation Sans"&gt;, &lt;size=10&gt;, &lt;h=1&gt;, &lt;line_spacing=0.5&gt;, &lt;pad=0&gt;);
 
 **Description:** 
 
