@@ -112,7 +112,7 @@ These libraries are available under a CC-BY-4.0 license.
 **Usage:** 
 
 - attachable_text3d(text);
-- attachable_text3d(text, &lt;font="Liberation Sans"&gt;, &lt;size=10&gt;, &lt;h=1&gt;, &lt;pad=0&gt;, &lt;anchor=CENTER&gt;, &lt;spin=0&gt;, &lt;orient=UP&gt;);
+- attachable_text3d(text, <font="Liberation Sans">, <size=10>, <h=1>, <pad=0>, <align=LEFT>, <spacing=1>, <direction="ltr">, <language="en">, <script="latin">, <anchor=CENTER>, <spin=0>, <orient=UP>);
 
 **Description:** 
 
@@ -125,7 +125,8 @@ fonts for which accurate measurements are available. Font families, or families 
 specified; examples: `font="Times New Roman"`, `font="Liberation Serif:style=Italic"`, `font="Arial:style=Bold Italic"`.
 When not specified, `font` defaults to whatever `AT3D_DEFAULT_FONT` is set.
 
-All text is aligned to the left.
+All text is by default aligned to the left. Horizontal alignment can be adjusted by setting `align` to one of 
+`LEFT`, `CENTER`, or `RIGHT`.
 
 The anchor bounding box constructed for the text is as wide as the longest single
 text element; and, as deep as the sum of text heights of each text element; and, the
