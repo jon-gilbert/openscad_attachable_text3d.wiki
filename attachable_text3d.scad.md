@@ -320,7 +320,7 @@ Given a list of text and sizing pairings `text_and_sizes`, calculate the dimensi
 
 - assert the geometry of texts_and_sizes; and make sure all [0] are texts or lists and all [1] are numbers
 
-**Example 1:** a multie
+**Example 1:** a multisize boundary call. Note that each individual block has its own dimension available:
 
     include <attachable_text3d.scad>
     v = [
