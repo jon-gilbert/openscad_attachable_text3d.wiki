@@ -53,7 +53,7 @@ These libraries are available under a CC-BY-4.0 license.
 
 **Description:** 
 
-Given a string of text `text`, or a list of strings, create a single 3D model of that text. The resulting model will have BOSL2 attachable anchor points on it, and can be positioned and attached to as needed.
+Given a string of text `text`, or a list of strings (also `text`), create a single 3D model of that text. The resulting model will have BOSL2 attachable anchor points on it, and can be positioned and attached to as needed.
 
 `font` must be a font-name and style listed in `AT3D_ATTACHABLE_FONTS`,  because those are the fonts for which accurate measurements are available. Font families, or families and styles, may be specified; examples: `font="Times New Roman"`, `font="Liberation Serif:style=Italic"`, `font="Arial:style=Bold Italic"`. When not specified, `font` defaults to whatever `AT3D_DEFAULT_FONT` is set.
 
