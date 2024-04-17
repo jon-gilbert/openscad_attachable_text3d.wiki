@@ -4,7 +4,7 @@ OpenSCAD module for creating blocks of 3D text that are attachable with BOSL2.
 
 To use, add the following lines to the beginning of your file:
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
 
 
 You must additionally have the `fontmetrics.scad` and `fontmetricsdata.scad`
@@ -109,7 +109,7 @@ Anchor Name | Position Description
 
 <img align="left" alt="attachable\_text3d() Example 1" src="images/attachable_text3d/attachable_text3d.png" width="320" height="240">
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     attachable_text3d("Lorem Ipsum");
 
 <br clear="all" /><br/>
@@ -118,7 +118,7 @@ Anchor Name | Position Description
 
 <img align="left" alt="attachable\_text3d() Example 2" src="images/attachable_text3d/attachable_text3d_2.png" width="320" height="240">
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     attachable_text3d(["Lorem ipsum dolor sit amet,",
        "consectetur adipiscing elit",
        "sed do eiusmod tempor incididunt",
@@ -130,7 +130,7 @@ Anchor Name | Position Description
 
 <img align="left" alt="attachable\_text3d() Example 3" src="images/attachable_text3d/attachable_text3d_3.png" width="320" height="240">
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     attachable_text3d("Block 1")
       attach(RIGHT, LEFT)
          attachable_text3d(", and ")
@@ -145,7 +145,7 @@ Anchor Name | Position Description
 
 <br clear="all" />
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     attachable_text3d("Be Alert", font="Verdana:style=Bold", size=15)
        attach("text-left-fwd", "text-left-back")
           attachable_text3d(["The world needs", "more Lerts."], font="Verdana", size=10);
@@ -218,7 +218,7 @@ Anchor Name | Position Description
 
 <img align="left" alt="attachable\_text3d\_multisize() Example 1" src="images/attachable_text3d/attachable_text3d_multisize.png" width="320" height="240">
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     attachable_text3d_multisize([[["Lorem Ipsum"], 10]]);
 
 <br clear="all" /><br/>
@@ -227,7 +227,7 @@ Anchor Name | Position Description
 
 <img align="left" alt="attachable\_text3d\_multisize() Example 2" src="images/attachable_text3d/attachable_text3d_multisize_2.png" width="320" height="240">
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     v = [
        [["Lorem ipsum dolor sit amet,",
          "consectetur adipiscing elit,",
@@ -279,7 +279,7 @@ Given a list of strings `texts`, calculate the boundary sizing of all string ele
 
 **Example 1:** 
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     boundary = attachable_text3d_boundary("Ipsum");
     // boundary == [36.2821, 9.56907, 1]
 
@@ -322,7 +322,7 @@ Given a list of text and sizing pairings `text_and_sizes`, calculate the dimensi
 
 **Example 1:** a multisize boundary call. Note that each individual block has its own dimension available:
 
-    include <attachable_text3d.scad>
+    include <openscad_attachable_text3d/attachable_text3d.scad>
     v = [
       [["Lorem Ipsum"], 10],
       [["dolor sit amet", "consectetur adipiscing elit"], 5]
