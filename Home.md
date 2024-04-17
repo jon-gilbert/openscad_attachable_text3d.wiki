@@ -1,4 +1,4 @@
-# attachable_text3d.scad
+# openscad_attachable_text3d
 
 This is an OpenSCAD module for creating blocks of 3D text that are attachable with BOSL2.
 
